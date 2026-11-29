@@ -26,5 +26,10 @@
     "nov29_blister_verify"
   ],
   "checked_at": "2026-11-29",
-  "publication_status": "제작 완료·공개 준비"
+  "publication_status": "홈페이지 공개 완료",
+  "public_url": "https://bareunwalking.org/press/walking-foot-blisters-prevention-and-care/",
+  "deployment_commit": "a461d93",
+  "published_at": "2026-11-29T05:30:33.102Z",
+  "verified_at": "2026-11-29T05:32:30.979Z",
+  "verification": "Cloudflare Pages success; 목록·상세·이미지·출처·canonical·사이트맵·RSS HTTP200 확인"
 }
