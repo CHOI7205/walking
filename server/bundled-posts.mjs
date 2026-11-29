@@ -1,4 +1,4 @@
-// Generated from date-based blog folders; includes authorized publication updates.
+// Bundled published posts.
 export const bundledPosts = [
   {
     "id": "bundled-walking-posture-check",
@@ -604,5 +604,25 @@ export const bundledPosts = [
     "status": "published",
     "published_at": "2026-11-28T00:58:14.406Z",
     "updated_at": "2026-11-28T00:58:14.406Z"
+  },
+  {
+    "id": "bundled-walking-foot-blisters-prevention-and-care",
+    "slug": "walking-foot-blisters-prevention-and-care",
+    "title": "걷다 발이 쓸린다면, 물집이 생기기 전에 멈춰 살펴보세요",
+    "excerpt": "대한바른자세걷기협회가 걷는 중 발이 쓸릴 때 신발·양말을 점검하는 방법과 물집 보호, 진료가 필요한 신호를 AAD·NHS·CDC 공식 안내로 살펴봅니다.",
+    "body": "## 작은 따가움이 걷는 시간을 바꿀 수 있습니다\n\n주말 산책을 조금 길게 했더니 뒤꿈치가 화끈거리고, 집에 돌아와 보니 물집이 잡혀 있습니다. 새 신발을 길들이는 과정이라며 참거나 목표 거리를 채우려 계속 걷기 쉽지만, 피부가 보내는 신호부터 살피는 편이 좋습니다. 오늘은 발에 생기는 마찰 물집을 중심으로 신발과 양말을 점검하고, 이미 생긴 물집을 보호하는 방법을 알아봅니다. 같은 발 통증이라도 원인은 다양하므로 발바닥이 아프다는 이유만으로 모두 물집이나 족저근막염이라고 생각하지는 마세요.\n\n## 예방의 출발점은 반복되는 마찰을 줄이는 것입니다\n\n미국피부과학회는 피부가 신발이나 옷 등에 반복해서 쓸릴 때 물집이 생길 수 있다고 설명합니다. 발을 보호하려면 신발이 지나치게 조이거나 헐겁지 않은지 살펴야 합니다. 양말도 습기를 배출하는 제품을 고려할 수 있습니다. 영국 NHS는 땀이 많이 나면 양말을 자주 갈아 신도록 안내합니다. 특정 브랜드나 비싼 신발이 물집을 막아준다는 뜻은 아닙니다. 지금 신은 상태에서 같은 부위가 계속 쓸리는지 확인하고, 젖은 양말로 버티지 않는 데 초점을 맞춥니다. [미국피부과학회 AAD — How to prevent and treat blisters](https://www.aad.org/public/everyday-care/injured-skin/burns/prevent-treat-blisters) · [영국 NHS — Blisters](https://www.nhs.uk/conditions/blisters/)\n\n## 새 신발은 짧게 확인하고 불편하면 멈춥니다\n\nNHS는 새 신발을 편안해질 때까지 짧은 시간씩 신어보도록 권합니다. 처음부터 긴 산책에 투입하기보다 돌아오기 쉬운 가까운 길에서 착용감을 확인하는 방법으로 적용할 수 있습니다. 미국피부과학회는 활동 중 통증이나 불편이 생기거나 피부가 붉어지면 멈추도록 안내합니다. 잠깐 쉰 뒤 무조건 같은 거리를 다시 채우기보다, 양말 상태와 쓸린 부위를 먼저 살펴보세요. 신발을 벗어 확인할 때는 보행로 한가운데를 피하고 안전한 곳에 앉는 등 주변 상황도 함께 고려합니다. [영국 NHS — Blisters](https://www.nhs.uk/conditions/blisters/) · [미국피부과학회 AAD — How to prevent and treat blisters](https://www.aad.org/public/everyday-care/injured-skin/burns/prevent-treat-blisters)\n\n## 이미 생긴 물집은 터뜨리지 않고 보호합니다\n\n물집을 손으로 짜거나 바늘로 직접 터뜨리지 마세요. NHS는 부드럽게 씻고 말린 뒤 반창고나 패드가 있는 드레싱으로 덮어 보호하도록 안내합니다. 이미 터졌다면 손을 씻은 후 다루고, 남은 피부를 벗기거나 가장자리를 뜯지 않습니다. 덮개 선택이 어렵다면 약사나 의료진에게 상담할 수 있습니다. 나을 때까지는 물집을 만든 신발이나 활동으로 같은 부위를 계속 자극하지 않는 것이 좋습니다. 며칠 안에 반드시 낫는다고 단정하거나 아픈 부위를 억지로 단련할 필요는 없습니다. [영국 NHS — Blisters](https://www.nhs.uk/conditions/blisters/)\n\n## 감염 신호와 당뇨가 있을 때는 더 일찍 상담합니다\n\n물집에 열감이나 고름이 생기고 주변이 붉어지거나 통증·부기가 심해지면 의료기관에서 확인받으세요. 크고 매우 아픈 물집, 반복되거나 뚜렷한 이유 없이 생기는 물집도 단순 마찰로 넘기지 않습니다. 특히 당뇨로 발의 감각이 떨어져 있으면 상처를 늦게 알아차릴 수 있습니다. 미국 CDC는 당뇨가 있는 사람이 물집이나 상처를 발견하면 다음 정기진료까지 기다리지 말고 바로 의료진을 만나도록 안내합니다. 통증이 적다는 사실만으로 발이 안전하다고 판단하지 않는 것이 중요합니다. [영국 NHS — Blisters](https://www.nhs.uk/conditions/blisters/) · [미국피부과학회 AAD — How to prevent and treat blisters](https://www.aad.org/public/everyday-care/injured-skin/burns/prevent-treat-blisters) · [미국 CDC — Your Feet and Diabetes](https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html)\n\n## 오늘은 걷기 전후에 발과 양말을 살펴보세요\n\n오늘 나서기 전에는 발에 이미 쓸린 자리가 없는지, 양말이 젖어 있지 않은지 확인해보세요. 돌아온 뒤에는 신발을 벗고 평소 자극받는 부위를 살펴봅니다. 이렇게 짧게 점검하면 다음 산책의 신발과 활동량을 조정할 단서를 얻을 수 있습니다. 불편이 계속된다면 걷는 양만 줄이거나 신발만 바꾸며 버티지 말고 원인을 상담하세요. 걷기는 아픈 발을 참고 완주하는 시험이 아닙니다. 오늘의 작은 목표는 거리를 늘리는 일보다 피부를 편안하게 지키고 다음에도 무리 없이 걸을 준비를 하는 것입니다.\n\n대표 사진: [PxHere #609416](https://pxhere.com/en/photo/609416), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).",
+    "category": "걷기 정보",
+    "author": "대한바른자세걷기협회",
+    "source_name": "AAD · NHS · CDC",
+    "source_url": "https://www.aad.org/public/everyday-care/injured-skin/burns/prevent-treat-blisters",
+    "cover_id": "",
+    "cover_image": "/assets/images/walking-foot-blisters-prevention-and-care.png",
+    "cover_alt": "흰 양말과 빨간 끈 신발을 신은 발을 위에서 본 실제 참고 사진",
+    "cover_caption": "신발과 양말 착용 참고 사진. PxHere #609416, CC0 1.0(촬영자 이름 미표시). 특정 신발이나 양말의 물집 예방 효과를 보여주는 자료가 아닙니다.",
+    "body_images": [],
+    "asset_ids": "[]",
+    "status": "published",
+    "published_at": "2026-11-29T05:30:33.102Z",
+    "updated_at": "2026-11-29T05:30:33.102Z"
   }
 ];
