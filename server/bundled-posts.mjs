@@ -1,4 +1,4 @@
-// Bundled published posts.
+// Bundled association articles.
 export const bundledPosts = [
   {
     "id": "bundled-walking-posture-check",
@@ -624,5 +624,25 @@ export const bundledPosts = [
     "status": "published",
     "published_at": "2026-11-29T05:30:33.102Z",
     "updated_at": "2026-11-29T05:30:33.102Z"
+  },
+  {
+    "id": "bundled-walking-and-breaking-up-sitting-time",
+    "slug": "walking-and-breaking-up-sitting-time",
+    "title": "걷기 운동을 해도, 오래 앉아 있는 시간은 따로 줄여야 합니다",
+    "excerpt": "대한바른자세걷기협회가 WHO·CDC 지침을 바탕으로 걷기와 좌식 시간의 차이, 생활 속 짧은 이동, 기록과 안전 수칙을 설명합니다.",
+    "body": "하루 걷기 목표를 채웠다고 나머지 시간을 계속 앉아서 보내도 괜찮을까요? 대한바른자세걷기협회는 바른 자세 걷기를 생활에 연결할 때 운동 시간과 함께 오래 앉아 있는 습관도 살펴보기를 제안합니다. 이번 글은 WHO 신체활동 지침과 CDC 안내를 바탕으로 정리한 생활 실천 정보입니다.\n\n## 걷기 시간과 앉아 있는 시간은 다른 질문입니다\n\n걷기는 신체활동을 늘리는 방법입니다. 반면 좌식 행동은 깨어 있는 동안 앉거나 기대거나 누운 자세로 에너지 소비가 낮은 활동을 하는 것을 뜻합니다. 정해진 운동을 했더라도 업무·이동·영상 시청 때문에 좌식 시간이 길 수 있습니다. 따라서 ‘오늘 얼마나 걸었나’와 ‘얼마나 오래 앉아 있었나’를 함께 기록해보는 편이 생활 전체를 이해하기 좋습니다.\n\n## WHO가 권하는 방향은 덜 앉고 더 움직이기입니다\n\nWHO는 성인에게 좌식 시간을 제한하고, 앉아 있는 시간을 가벼운 강도를 포함한 신체활동으로 바꾸도록 권고합니다. 이는 모든 사람에게 동일한 간격의 휴식을 처방하거나 특정 분수만 지키면 위험이 사라진다는 뜻은 아닙니다. 오래 앉아 있는 시간과 건강 결과의 관계에는 관찰연구가 포함되므로 개인의 질병 발생을 단정해서도 안 됩니다.\n\n## 짧은 이동을 일상에 넣어보세요\n\n전화 통화를 마친 뒤 물을 마시러 이동하거나, 업무 한 단락을 마칠 때 안전한 실내 통로를 잠시 걷는 식으로 시작할 수 있습니다. 쉬는 시간을 알림으로 정하더라도 그 간격은 개인의 업무와 몸 상태에 맞춘 실천 도구입니다. ‘몇 분마다 반드시 걸어야 한다’는 보편적 치료 기준으로 받아들이지는 마세요. 잠깐 서기만 하는 것과 실제로 걷는 것은 활동량이 다릅니다.\n\n## 바른 자세 걷기는 과하게 힘주는 자세가 아닙니다\n\n앉았다 일어난 직후에는 어지럽지 않은지 확인하고 천천히 출발하세요. 시선은 이동 방향을 살피고, 어깨와 팔은 편안하게 두며 무리하게 보폭을 늘리지 않습니다. 실내에서도 바닥의 물기와 전선, 문턱을 먼저 점검하세요. 균형이 불안정하면 익숙한 보조도구와 안전한 동선을 사용하고, 혼자 어려운 균형 과제를 시도하지 않습니다.\n\n## 짧은 걷기가 주간 운동 전체를 대신하지는 않습니다\n\nCDC는 65세 이상 성인에게 중강도 유산소 활동 주 150분 이상 또는 이에 상응하는 활동과 주 2일 이상의 근력 활동, 균형 활동을 함께 안내합니다. 짧은 움직임은 활동을 더할 기회이지만 가벼운 이동 시간을 모두 중강도 운동으로 계산해서는 안 됩니다. 권장량을 바로 채우기 어렵다면 자신의 능력과 상태에 맞는 양부터 시작할 수 있습니다.\n\n## 이번 주에는 숫자 두 가지를 기록해보세요\n\n걷기 시간과 가장 오래 연속으로 앉아 있었던 구간을 간단히 적어보세요. 여기에 피로·통증·어지럼 여부를 덧붙이면 다음 실천을 조정하기 좋습니다. 기록은 진단 도구가 아니라 습관을 살펴보는 자료입니다. 활동 중 흉통이나 실신, 갑작스러운 심한 호흡곤란이 생기면 운동을 중단하고 즉시 의료 도움을 받으세요. 최근 수술을 받았거나 활동 제한을 안내받았다면 담당 의료진의 지침을 우선합니다.\n\n### 근거와 해석 범위\n\n이 글은 공공기관의 신체활동 지침을 일상에 적용한 해설입니다. 개별 환자에게 적용할 운동 처방이나 특정 휴식 간격의 효과를 입증한 임상시험 보고가 아닙니다. 아래 자료를 2026년 11월 30일 확인했으며, 오래된 지침을 새로운 연구 결과로 표시하지 않았습니다.\n\n[WHO · Physical activity](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity)\n\n[WHO · Guidelines on physical activity and sedentary behaviour, 2020](https://www.ncbi.nlm.nih.gov/books/NBK566046/)\n\n[CDC · Older Adult Activity: An Overview, 2025년 12월 4일](https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html)",
+    "category": "걷기 정보",
+    "author": "대한바른자세걷기협회",
+    "source_name": "WHO · CDC",
+    "source_url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+    "cover_id": "",
+    "cover_image": "/assets/images/winter-walking-body-temperature-and-layers.jpg",
+    "cover_alt": "모자와 겨울 외투를 착용한 사람이 눈 덮인 숲길을 걷는 참고 사진",
+    "cover_caption": "야외 걷기 참고 사진. 사진: Viktorya Sergeeva / Pexels, Pexels License. 협회 교육 현장이나 앉기 휴식 실험 사진은 아닙니다. 기존 사용 허가 사진을 재사용했습니다.",
+    "body_images": [],
+    "asset_ids": "[]",
+    "status": "published",
+    "published_at": "2026-11-30T09:00:00+09:00",
+    "updated_at": "2026-11-30T09:00:00+09:00"
   }
 ];
