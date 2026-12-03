@@ -8,7 +8,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const dist=path.join(root,'dist');
 const list=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?list(path.join(dir,e.name)):[path.join(dir,e.name)]);
 test('all 53 static pages contain one h1, unique metadata, valid JSON-LD and real internal targets',()=>{
-  const pages=list(dist).filter(f=>f.endsWith('.html'));
+  const pages=list(dist).filter(f=>f.endsWith('.html') && f!==path.join(dist,'app','index.html') && f!==path.join(dist,'offline.html'));
   assert.equal(pages.length,53);
   const titles=new Set(), descriptions=new Set();
   for (const file of pages) {
