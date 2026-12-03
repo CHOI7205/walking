@@ -684,5 +684,25 @@ export const bundledPosts = [
     "status": "published",
     "published_at": "2026-12-02T09:00:00+09:00",
     "updated_at": "2026-12-02T09:00:00+09:00"
+  },
+  {
+    "id": "bundled-walking-stick-height-tip-safety",
+    "slug": "walking-stick-height-tip-safety",
+    "title": "지팡이를 짚고 걷기: 높이·고무팁·사용 환경부터 확인하세요",
+    "excerpt": "대한바른자세걷기협회가 NHS 자료를 바탕으로 지팡이 높이, 고무팁 마모, 겨울철 보행환경과 계단 이용 전 교육의 중요성을 정리합니다.",
+    "body": "대한바른자세걷기협회가 오늘 살펴볼 주제는 지팡이를 사용하는 분의 걷기 준비입니다. 바른 자세 걷기를 실천할 때는 몸의 정렬뿐 아니라 보조도구가 몸과 생활환경에 맞는지도 함께 살펴야 합니다.\n\n## 지팡이가 필요한 이유부터 확인하세요\n\nNHS는 지팡이를 균형과 지지를 돕는 보행보조도구로 설명합니다. 손잡이 형태와 높이, 혼자 세워둘 수 있는 구조, 휴식용 좌석의 필요 여부 등 선택할 요소가 다양합니다.[1] 다른 사람이 편하게 쓰는 제품이 나에게도 맞는다고 단정할 수는 없습니다.\n\n특히 더 많은 지지가 필요한 사람에게는 보행기가 적합할 수 있습니다. NHS도 보행기가 지팡이보다 더 많은 지지를 제공한다고 안내합니다.[1] 도구의 종류는 가격이나 외관만으로 정하기보다 물리치료사 등 전문가와 실제 보행 능력, 손 기능, 이동할 장소를 함께 검토해 결정하는 것이 좋습니다.\n\n## 높이와 잡는 손은 개인에게 맞추세요\n\nSouth Tees NHS 안내에서는 팔을 내렸을 때 손목 높이에 손잡이가 오도록 조정하며, 한쪽 다리가 아프거나 약한 경우 반대쪽 손으로 지팡이를 잡는 원칙을 설명합니다.[2] 이는 일반적인 안내입니다. 수술 후 체중부하 제한이나 양측의 문제가 있다면 담당자의 개별 지시를 따르세요.\n\n## 출발 전에는 고무팁과 연결부를 살피세요\n\n지팡이 끝의 고무팁은 바닥과 닿는 부품입니다. 마모되거나 갈라졌다면 교체가 필요합니다. 몸통의 휨·균열, 느슨한 손잡이, 높이 조절용 고정핀도 확인하세요.[2] 손상이 의심되는 도구는 사용하지 말고 공급처나 전문가에게 점검을 요청하세요.\n\nGeorge Eliot Hospital 역시 고무팁을 정기적으로 살피고 몸통 손상이나 느슨한 부품을 발견하면 물리치료 부서에 문의하도록 안내합니다.[3] 오늘 출발 전에는 손잡이부터 바닥 끝까지 한 번 훑어보는 시간을 가져보세요.\n\n## 겨울에는 바닥과 이동 경로도 점검하세요\n\n젖은 바닥, 낙엽, 얼음은 주의해야 할 환경입니다. 집 안의 느슨한 러그와 장애물을 치우고 발을 잘 잡아주는 신발을 신으세요.[2] 지팡이가 있다고 미끄러운 길을 안전하게 통과할 수 있다고 판단하지 마세요.\n\n계단을 이용해야 한다면 물리치료사에게 사용법을 배우는 것이 좋습니다.[1] 글이나 사진만 보고 새로운 계단 동작을 시도하기보다 실제 환경에서 교육받으세요.\n\n## 근거를 어떻게 읽어야 할까요?\n\n이 글은 공공의료기관의 환자교육 자료를 정리한 실용 안내입니다. 특정 지팡이가 낙상을 몇 퍼센트 줄인다는 임상시험 결과를 제시한 글은 아닙니다. 대표사진도 일상의 참고 장면이며 올바른 사용법을 시연한 사진이 아닙니다.\n\n**오늘의 점검: 나에게 맞는 도구인가, 높이가 적절한가, 고무팁과 연결부가 온전한가, 이동 경로가 안전한가.**\n\n관련 글: [신발의 마모와 낙상 예방](/press/footwear-wear-and-fall-prevention/) · [협회 교육 프로그램](/programs/)\n\n### 참고 자료\n\n[1] [NHS — Walking aids, wheelchairs and mobility scooters](https://www.nhs.uk/social-care-and-support/care-services-equipment-and-care-homes/walking-aids-wheelchairs-and-mobility-scooters/)\n\n[2] [South Tees Hospitals NHS Foundation Trust — How to use walking sticks](https://www.southtees.nhs.uk/resources/how-to-use-walking-sticks/) · 페이지 표시 최종 수정일 2023-10-16.\n\n[3] [George Eliot Hospital — Using crutches and sticks](https://www.geh.nhs.uk/patients-and-visitors/patients/patient-leaflets/using-crutches-and-sticks) · 승인 2024-09-30, 검토 예정 2027-09-30. 자료 확인일: 2026-12-03.\n\n### 사진 출처\n\nPedro Ribeiro Simões, [Elderly man walking with a cane on the street](https://commons.wikimedia.org/wiki/File:Elderly_man_walking_with_a_cane_on_the_street_(50131412547).jpg), 2009년 리스본 촬영. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). 웹용 크기 조정·압축. 사진 속 인물이나 촬영자가 협회를 추천한다는 의미는 아닙니다.\n\n일반적인 건강정보이며 개인의 보행평가와 처방을 대신하지 않습니다.",
+    "category": "걷기 정보",
+    "author": "대한바른자세걷기협회",
+    "source_name": "NHS · South Tees Hospitals · George Eliot Hospital",
+    "source_url": "https://www.southtees.nhs.uk/resources/how-to-use-walking-sticks/",
+    "cover_id": "",
+    "cover_image": "/assets/images/walking-stick-safety-simoes.jpg",
+    "cover_alt": "리스본 거리에서 지팡이를 짚고 걷는 남성의 흑백 사진",
+    "cover_caption": "사진: Pedro Ribeiro Simões / Wikimedia Commons, CC BY 2.0. 웹용 크기 조정·압축. 사용법 시범이 아닌 일상 참고사진입니다.",
+    "body_images": [],
+    "asset_ids": "[]",
+    "status": "published",
+    "published_at": "2026-12-03T02:52:52.485Z",
+    "updated_at": "2026-12-03T02:52:52.485Z"
   }
 ];
