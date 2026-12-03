@@ -151,6 +151,7 @@ public final class MainActivity extends Activity {
         Button refresh=new Button(this);refresh.setText("새로고침");refresh.setTextSize(14);refresh.setOnClickListener(v->openPage(path,title));toolbar.addView(refresh);holder.addView(toolbar);
         ProgressBar progress=new ProgressBar(this,null,android.R.attr.progressBarStyleHorizontal);holder.addView(progress,new LinearLayout.LayoutParams(-1,dp(3)));
         web=new WebView(this);holder.addView(web,new LinearLayout.LayoutParams(-1,0,1));
+        // Required by the owned site application forms; no native JavaScript bridge is exposed.
         web.getSettings().setJavaScriptEnabled(true);web.getSettings().setDomStorageEnabled(true);
         web.getSettings().setAllowFileAccess(false);web.getSettings().setAllowContentAccess(false);
         web.getSettings().setMixedContentMode(android.webkit.WebSettings.MIXED_CONTENT_NEVER_ALLOW);
@@ -177,7 +178,10 @@ public final class MainActivity extends Activity {
         try {startActivity(new Intent(Intent.ACTION_VIEW,uri));}catch(Exception e){new AlertDialog.Builder(this).setMessage("이 링크를 열 수 있는 앱을 찾지 못했습니다.").setPositiveButton("확인",null).show();}
     }
     private void handleBack(){if(web!=null&&web.canGoBack())web.goBack();else if(!"home".equals(screen))showHome();else finish();}
-    @Override public void onBackPressed(){handleBack();}
+    // Android 13+ uses the platform OnBackInvokedCallback registered in onCreate.
+    // This override preserves back navigation only on Android 8 through 12.
+    @android.annotation.SuppressLint("GestureBackNavigation")
+    @Override public void onBackPressed(){if(android.os.Build.VERSION.SDK_INT<33)handleBack();}
     @Override protected void onSaveInstanceState(Bundle out){super.onSaveInstanceState(out);out.putString("screen",screen);out.putString("path",webPath);out.putString("title",webTitle);}
     @Override protected void onResume(){super.onResume();handler.removeCallbacks(ticker);handler.post(ticker);}
     @Override protected void onPause(){handler.removeCallbacks(ticker);super.onPause();}

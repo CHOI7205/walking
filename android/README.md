@@ -46,3 +46,7 @@ debug APK는 테스트 전용이며 플레이스토어 제출용이 아닙니다
 ## 제출 준비
 
 `store/listing-ko.md`와 `store/release-checklist.md`는 등록용 초안입니다. 개인정보 URL은 앱 내부 안내만으로 대체할 수 없으므로 앱 데이터 처리 내용을 포함하는 공개 HTTPS 페이지를 먼저 확인해야 합니다. 데이터 보안·건강 앱 선언·콘텐츠 등급·대상 연령은 계정 담당자가 실제 수집·서버 운영 상태에 맞게 확인합니다.
+
+## 빌드 결과
+
+2026-12-04 APK/AAB 빌드 및 Lint 검사 완료. 상세 확인 범위와 미완료 작업은 `store/build-verification.md`를 확인하세요. Gradle Wrapper가 포함되어 `./gradlew`로 빌드할 수 있습니다.
