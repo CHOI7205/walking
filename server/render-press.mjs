@@ -17,7 +17,17 @@ export function renderMarkdown(source,allowedIds=[],allowedImages=[]) {
     if(img&&allowedIds.includes(img[2]))return `<figure class="post-figure"><img src="/media/${img[2]}" alt="${e(img[1])}" loading="lazy">${img[1]?`<figcaption>${e(img[1])}</figcaption>`:''}</figure>`;
     const heading=block.match(/^(#{2,3})\s+([^\n]+)$/);
     if(heading)return `<h${heading[1].length}>${inlineText(heading[2])}</h${heading[1].length}>`;
+    const lines=block.split('\n');
+    if(lines.length>=2&&lines.every(line=>/^\|.*\|$/.test(line))){
+      const cells=line=>line.slice(1,-1).split('|').map(cell=>cell.trim());
+      const headers=cells(lines[0]);
+      if(cells(lines[1]).length===headers.length&&cells(lines[1]).every(cell=>/^:?-{3,}:?$/.test(cell))){
+        const rows=lines.slice(2).map(cells);
+        if(rows.every(row=>row.length===headers.length))return '<div class="post-table-scroll" tabindex="0" role="region" aria-label="비교표"><table><thead><tr>'+headers.map(cell=>'<th scope="col">'+inlineText(cell)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(cell=>'<td>'+inlineText(cell)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+      }
+    }
     if(block.split('\n').every(line=>/^-\s+/.test(line)))return '<ul>'+block.split('\n').map(line=>'<li>'+inlineText(line.slice(2))+'</li>').join('')+'</ul>';
+    if(lines.every(line=>/^\d+\.\s+/.test(line)))return '<ol>'+lines.map(line=>'<li>'+inlineText(line.replace(/^\d+\.\s+/,''))+'</li>').join('')+'</ol>';
     return '<p>'+inlineText(block).replace(/\n/g,'<br>')+'</p>';
   }).join('\n');
 }
