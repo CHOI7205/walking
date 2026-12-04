@@ -1,5 +1,5 @@
 export const programs = [
-  {slug:'community',num:'01',category:'보건소 · 복지관',title:'지역사회 바른 걷기',short:'주민의 일상에 가까운 걷기 교육',description:'보건소와 복지관의 지역주민을 위한 교육입니다. 족압과 보행 습관을 이해하고, 걷기와 근력·균형·유연성 운동을 함께 배웁니다.',audience:'보건소·지자체·노인복지관·지역 건강증진기관',image:'community',alt:'서호노인복지관 참여자들이 야외에서 균형운동을 배우는 모습',items:['올바른 걷기와 신발 선택에 관한 이론','족압·보행 특성을 살펴보는 측정 구성 협의','유연성·균형·근력운동과 걷기 실습','과정에 따른 사전·사후 측정 구성 협의'],cases:['dongjak-foot-health','songpa','sinwol-center','seoho','gwonseon','jangan','yangju','pangyo','yangcheon','seocho-ai-walking','gunpo-fall-prevention'],note:'실내 강의와 야외 실습을 조합할 수 있습니다. 대상자의 특성, 현장 환경과 회차에 따라 내용을 협의합니다.'},
+  {slug:'community',num:'01',category:'보건소 · 복지관',title:'지역사회 바른 걷기',short:'주민의 일상에 가까운 걷기 교육',description:'보건소와 복지관의 지역주민을 위한 교육입니다. 족압과 보행 습관을 이해하고, 걷기와 근력·균형·유연성 운동을 함께 배웁니다.',audience:'보건소·지자체·노인복지관·지역 건강증진기관',image:'community',alt:'서호노인복지관 참여자들이 야외에서 균형운동을 배우는 모습',items:['올바른 걷기와 신발 선택에 관한 이론','족압·보행 특성을 살펴보는 측정 구성 협의','유연성·균형·근력운동과 걷기 실습','과정에 따른 사전·사후 측정 구성 협의'],cases:['gaeul-health-center','dongjak-foot-health','songpa','sinwol-center','seoho','gwonseon','jangan','yangju','pangyo','yangcheon','seocho-ai-walking','gunpo-fall-prevention'],note:'실내 강의와 야외 실습을 조합할 수 있습니다. 대상자의 특성, 현장 환경과 회차에 따라 내용을 협의합니다.'},
   {slug:'school',num:'02',category:'학교 · 청소년',title:'학생 바른자세·보행 교육',short:'자신의 발과 걸음을 이해하는 시간',description:'성장기 학생이 자신의 발과 보행 습관을 이해하도록 돕는 교육입니다. 학교 현장에서 족압 측정과 올바른 보행 교육을 진행하는 방식으로 구성합니다.',audience:'초·중·고등학교·교육기관·학생 건강증진 담당기관',image:'school',alt:'권선구보건소와 협회의 학생 바른 성장 프로젝트 안내문',items:['학생 눈높이에 맞춘 발과 보행 습관 이해','학교 방문 족압 측정 구성 협의','바른 자세와 올바른 보행을 위한 교육','학급 규모·장소에 맞춘 진행 방식 협의'],cases:['school-project','gyeonggi-education'],note:'학년, 학급 수, 교육 공간과 측정 장비 운영 여건을 먼저 확인합니다. 자세나 성장의 결과를 보장하는 과정은 아닙니다.'},
   {slug:'workplace',num:'03',category:'기업 · 임직원',title:'직장인 발 건강·걷기 교육',short:'일터에서 시작하는 바른 걷기 습관',description:'기업 임직원이 발과 보행을 이해하고 일상에서 활용할 걷기 방법을 배우는 교육입니다. 족압 분석과 걷기 교육을 기관의 운영 목적에 맞게 구성합니다.',audience:'기업 인사·복지·안전보건 담당 부서',image:'workplace',alt:'신세계 남산캠퍼스의 스마트 족압분석을 통한 올바른 보행 강의 안내',items:['족압과 보행 습관을 이해하는 강의','발 건강과 운동화 선택에 관한 교육','올바른 걷기 및 운동 실습 구성 협의','사내 강의·캠페인에 맞춘 현장 운영'],cases:['shinsegae','sbs','samsung','hyundai'],note:'근무 환경과 참여 인원에 따라 강의형 또는 측정·체험형으로 협의합니다. 구체적인 시간과 비용은 교육 구성에 따라 달라집니다.'},
   {slug:'experience',num:'04',category:'행사 · 건강 체험',title:'찾아가는 걷기·족압 체험',short:'현장에서 만나고, 직접 살펴보는 내 걸음',description:'지역 걷기축제와 건강 행사에서 족압 측정 및 보행 교육을 진행합니다. 행사 동선과 참여 규모를 고려해 체험 운영을 협의합니다.',audience:'지자체·지역 행사 주최기관·건강 캠페인 운영기관',image:'lecture',alt:'참여자들을 대상으로 진행하는 바른 걷기 교육 현장',items:['행사 공간과 예상 참여 인원 사전 협의','족압 측정 및 보행 특성 설명','올바른 걷기와 운동 방법 교육','현장 동선과 장비 운영 방식 협의'],cases:['dongjak-foot-health','yangcheon-marathon','ywca','anseong-festival','seocho-health','baby-expo','seongnam-senior','chuncheon-walking-festival','chuncheon-childcare','sillegil-walk'],note:'측정 가능 인원과 운영 방식은 행사 시간, 장비 수와 공간에 따라 결정합니다.'},
@@ -19,6 +19,20 @@ export const programs = [
   },
 ];
 export const cases = [
+  {
+    slug:'gaeul-health-center',category:'보건소 · 복지관',program:'community',
+    title:'개울건강센터 나의 족압 알고 바르게 걷기 교육',institution:'개울건강센터',
+    date:'2026.12.04',period:'2026년 12월 4일 · 1차 09:00~11:00 / 2차 13:00~15:00',
+    audience:'개울건강센터 이용자 · 안내문상 대상 30명',
+    eventPhoto:'gaeul-20261204-education.jpg',alt:'개울건강센터에서 강사가 주민들에게 발과 보행에 관해 설명하는 교육 현장',
+    photoNote:'개울건강센터에서 진행한 족압·바르게 걷기 교육 현장. 협회 제공 사진.',
+    summary:'대한바른자세걷기협회 강사진이 개울건강센터에서 족압 측정과 발의 형태에 따른 바르게 걷기 이론·실습 교육을 진행했습니다.',
+    body:'대한바른자세걷기협회는 2026년 12월 4일 개울건강센터에서 센터 이용자를 대상으로 ‘나의 족압 알고 바르게 걷기 교육’을 진행했습니다. 양천구보건소 교육 안내문에는 오전과 오후 두 차례의 일정과 이용자 30명을 대상으로 한 운영 계획이 소개돼 있습니다. 현장에는 족압 측정 장비와 결과 안내를 위한 노트북·프린터를 마련했으며, 강사진이 주민들과 함께 발바닥 압력과 발의 형태를 이해하고 바른 자세와 걷기 방법을 살펴보는 시간을 가졌습니다. 안내문상 대상 인원은 실제 참석 인원 집계와 구분합니다.',
+    items:['자기 족압(발바닥 압력) 모양 측정','발의 형태에 따른 바르게 걷기 이론 및 실습','스마트 족압 측정에서 바른 자세 찾기와 걷기 교육으로 연결'],
+    photos:[['gaeul-20261204-equipment.jpg','족압 측정 장비와 노트북·프린터를 마련한 개울건강센터 현장'],['gaeul-20261204-notice.jpg','양천구보건소 교육 안내문: 2026년 12월 4일, 오전·오후 두 차례 나의 족압 알고 바르게 걷기 교육']],
+    preservePhotoRatio:true,
+    source:'협회 제공 현장 사진 2장 및 양천구보건소 교육 안내문 사진',sourceUpdated:'2026년 12월 4일',
+  },
 {
   "slug": "dongjak-foot-health",
   "articleUrl": "https://bareunwalking.org/press/dongjak-foot-pressure-footwear-event-20261123/",

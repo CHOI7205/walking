@@ -79,7 +79,8 @@ const breadcrumb = crumbs => `<nav class="breadcrumb" aria-label="현재 위치"
 const pageTop = (title,lead,eyebrow,crumbs) => `<section class="page-top"><div class="container">${breadcrumb(crumbs)}<p class="eyebrow">${eyebrow}</p><h1>${esc(title)}</h1><p class="lead">${esc(lead)}</p></div></section>`;
 const faqBlock = list => `<div class="faq">${list.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div>`;
 const faqSchema = list => ({'@type':'FAQPage',mainEntity:list.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))});
-const caseImageUrl = item => item.eventPhoto ? `/assets/images/events/${item.eventPhoto}.webp` : `/assets/images/${item.image}-1280.webp`;
+const eventImageUrl = name => `/assets/images/events/${name}${/\.(?:jpe?g|png|webp)$/i.test(name)?'':'.webp'}`;
+const caseImageUrl = item => item.eventPhoto ? eventImageUrl(item.eventPhoto) : `/assets/images/${item.image}-1280.webp`;
 const caseImage = (item, detail = false) => {
   const detailClass = item.eventPhoto || item.image === 'school' ? 'detail-image poster' : 'detail-image';
   if (item.eventPhoto) {
@@ -87,7 +88,7 @@ const caseImage = (item, detail = false) => {
   }
   return image(item.image, item.alt, detail ? `class="${detailClass}" width="1280" height="960" loading="eager"` : 'width="640" height="457" loading="lazy"');
 };
-const casePhotos = item => item.photos?.length ? `<h2>현장 사진</h2><div class="event-photo-grid">${item.photos.map(([name,caption])=>`<figure class="event-photo"><a href="/assets/images/events/${esc(name)}.webp" aria-label="${esc(caption)} 사진 크게 보기"><img src="/assets/images/events/${esc(name)}.webp" alt="${esc(caption)}" loading="lazy" decoding="async"></a><figcaption>${esc(caption)}</figcaption></figure>`).join('')}</div>` : '';
+const casePhotos = item => item.photos?.length ? `<h2>현장 사진</h2><div class="event-photo-grid${item.preservePhotoRatio?' natural-photos':''}">${item.photos.map(([name,caption])=>`<figure class="event-photo"><a href="${esc(eventImageUrl(name))}" aria-label="${esc(caption)} 사진 크게 보기"><img src="${esc(eventImageUrl(name))}" alt="${esc(caption)}" loading="lazy" decoding="async"></a><figcaption>${esc(caption)}</figcaption></figure>`).join('')}</div>` : '';
 const caseCard = item => `<article class="case-card" data-category="${esc(item.category)}"><a href="/stories/${item.slug}/"><div class="photo ${(item.poster || item.image==='school')?'school':''}">${caseImage(item)}</div>${item.photoNote ? `<div><small>${esc(item.photoNote)}</small></div>` : ''}<span class="pill">${esc(item.category)}</span><h3>${esc(item.title)}</h3><div class="case-meta"><span>${esc(item.institution)}</span>${item.date ? `<span>${esc(item.date)}</span>` : ''}</div><p>${esc(item.summary)}</p></a></article>`;
 const articleCard = item => `<article class="info-card"><span class="pill">${esc(item.category)}</span><h3><a href="/insights/${item.slug}/">${esc(item.title)}</a></h3><p>${esc(item.lead)}</p>${link('/insights/'+item.slug+'/','자세히 읽기','text-link')}</article>`;
 const sidebar = program => `<aside class="sidebar"><h2>기관 교육 상담</h2><p>대상, 지역과 예상 인원,<br>희망 시기를 알려주세요.<br>교육 구성을 함께 협의합니다.</p>${link('/contact/'+(program?'?program='+program:''),'교육 문의하기')}<a href="tel:0234724177">${esc(config.phone)}</a><p><a href="mailto:${esc(config.email)}">${esc(config.email)}</a></p></aside>`;

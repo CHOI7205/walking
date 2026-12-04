@@ -1,8 +1,8 @@
 {
   "mode": "production",
   "origin": "https://bareunwalking.org",
-  "pages": 53,
-  "indexable": 50,
+  "pages": 54,
+  "indexable": 51,
   "routes": [
     "/",
     "/about/",
@@ -15,6 +15,7 @@
     "/programs/experience/",
     "/programs/instructor/",
     "/stories/",
+    "/stories/gaeul-health-center/",
     "/stories/dongjak-foot-health/",
     "/stories/songpa/",
     "/stories/sinwol-center/",

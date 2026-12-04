@@ -21,6 +21,7 @@ section[aria-labelledby="kim-name"],section[aria-labelledby="choi-name"],section
 .event-photo a{display:block}
 .event-photo a:focus-visible{outline-offset:-4px}
 .event-photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.natural-photos .event-photo img{aspect-ratio:auto;height:auto}
 .event-photo figcaption{display:grid;gap:4px;padding:16px 18px;font-size:15px;line-height:1.5}
 .event-photo figcaption span{color:var(--muted);font-size:14px}
 @media(max-width:600px){.field-links{margin-top:15px}.event-photo-group + .event-photo-group{margin-top:50px}}
