@@ -1,4 +1,4 @@
-// Bundled association articles.
+// Bundled association blog posts.
 export const bundledPosts = [
   {
     "id": "bundled-walking-posture-check",
@@ -704,5 +704,25 @@ export const bundledPosts = [
     "status": "published",
     "published_at": "2026-12-03T02:52:52.485Z",
     "updated_at": "2026-12-03T02:52:52.485Z"
+  },
+  {
+    "id": "bundled-walking-water-hydration-habit",
+    "slug": "walking-water-hydration-habit",
+    "title": "걷기 운동과 수분 섭취: 물병과 쉬어 갈 곳을 함께 챙기세요",
+    "excerpt": "대한바른자세걷기협회가 CDC·NHS 자료를 바탕으로 걷기 전후 수분 섭취와 몸의 신호를 살피는 방법을 안내합니다.",
+    "body": "걷기 운동을 나설 때 신발과 옷은 챙기면서 물은 잊기 쉽습니다. 대한바른자세걷기협회는 오늘, 바른 자세 걷기를 이어가는 생활 습관으로 수분 섭취를 살펴봅니다.\n\n## 걷는 날에는 물을 마실 기회도 준비하세요\n\n미국 질병통제예방센터(CDC)의 2026년 3월 갱신 안내는 신체활동이 늘면 물의 필요량도 증가할 수 있다고 설명합니다.[1] 산책을 준비할 때 물병과 쉬어 갈 장소를 함께 떠올려 보세요.\n\n## 모두에게 같은 양을 정할 필요는 없습니다\n\n필요한 수분량은 나이와 활동량 등 조건에 따라 다릅니다. 음식과 다른 음료에 포함된 수분도 하루 섭취량에 들어갑니다.[1] 따라서 ‘걷기 전 반드시 몇 리터’처럼 한 가지 숫자를 모든 사람에게 적용하지 않습니다. 의료진에게 수분 제한을 안내받았다면 그 지시를 우선하세요.\n\n## 음료를 고를 때는 물부터 생각해 보세요\n\nCDC는 당이 든 음료 대신 물을 선택하고, 재사용 물병을 휴대하는 방법을 제안합니다.[1] 걷기를 했다는 이유만으로 달콤한 음료를 습관적으로 추가하기보다 평소 마시는 음료도 함께 살펴보세요.\n\n## 어지럽거나 입이 마르면 멈춰 살피세요\n\nNHS는 갈증, 입 마름, 어지럼, 평소보다 적은 소변 등을 탈수 증상으로 안내합니다.[2] 걷다가 이런 불편이 나타나면 안전한 곳에서 멈추세요. 증상만으로 원인을 단정하지 말고, 어지럼이 지속되거나 상태가 좋지 않으면 진료를 받으세요. 혼란이나 호흡곤란이 있으면 119에 도움을 요청하세요.[2]\n\n## 오늘 산책에 적용할 세 가지\n\n- 출발할 때 물병을 챙깁니다.\n- 도중에 안전하게 멈춰 마실 장소를 정합니다.\n- 돌아와서 갈증과 몸의 느낌을 살핍니다.\n\n이 순서는 생활에 적용하기 위한 협회의 제안입니다. 바른 자세 걷기와 함께, 내 몸의 신호를 확인하는 습관도 이어가세요.\n\n### 참고 자료\n\n[1] [CDC — About Water and Healthier Drinks](https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/) · 2026-03-05 갱신.\n\n[2] [NHS — Dehydration](https://www.nhs.uk/conditions/dehydration/).\n\n자료 확인: 2026-12-04. 일반적인 건강정보이며 개인의 진단이나 치료를 대신하지 않습니다.\n\n사진: [Barbara Olsen / Pexels](https://www.pexels.com/photo/a-man-in-activewear-walking-while-holding-a-water-bottle-7870265/) · Pexels License. 물병을 들고 걷는 모습을 담은 참고 사진이며 협회 활동이나 특정 질환의 사례를 나타내지 않습니다.",
+    "category": "걷기 정보",
+    "author": "대한바른자세걷기협회",
+    "source_name": "CDC · NHS",
+    "source_url": "https://www.cdc.gov/healthy-weight-growth/water-healthy-drinks/",
+    "cover_id": "",
+    "cover_image": "/assets/images/walking-water-hydration-habit.jpg",
+    "cover_alt": "물병을 손에 들고 야외를 걷는 남성의 실제 사진",
+    "cover_caption": "사진: Barbara Olsen / Pexels · 물병을 휴대하는 걷기 참고 사진. 협회 활동 사진이 아닙니다.",
+    "body_images": [],
+    "asset_ids": "[]",
+    "status": "published",
+    "published_at": "2026-12-04T08:58:00+09:00",
+    "updated_at": "2026-12-04T08:58:00+09:00"
   }
 ];
