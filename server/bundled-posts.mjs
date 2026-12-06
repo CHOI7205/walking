@@ -764,5 +764,25 @@ export const bundledPosts = [
     "status": "published",
     "published_at": "2026-12-06T09:00:00+09:00",
     "updated_at": "2026-12-06T09:00:00+09:00"
+  },
+  {
+    "id": "bundled-knee-osteoarthritis-walking-plan",
+    "slug": "knee-osteoarthritis-walking-plan",
+    "title": "무릎 골관절염과 걷기: 거리보다 증상과 회복을 살펴보세요",
+    "excerpt": "대한바른자세걷기협회가 NHS·Arthritis UK 자료를 바탕으로 무릎 골관절염이 있을 때 걷기 경로·휴식·운동량을 조정하는 방법을 안내합니다.",
+    "body": "무릎 골관절염이 있으면 걷기가 관절을 더 상하게 할까 걱정하기 쉽습니다. 대한바른자세걷기협회는 ‘무조건 쉬기’나 ‘통증을 참고 많이 걷기’ 대신, 증상과 기능에 맞춘 활동 계획을 제안합니다.\n\n## 운동은 치료 계획의 한 부분입니다\n\nNHS는 골관절염 관리에서 근육을 강화하는 운동과 전반적인 체력을 기르는 운동을 함께 설명합니다. 걷기는 유산소 활동의 한 방법이지만 모든 운동을 대신하지 않습니다. 개인별 근력·균형·관절 움직임을 살펴 의료진이나 물리치료사와 계획을 정하는 것이 좋습니다.\n\n## 거리보다 편안하게 이동할 수 있는 길\n\n관절염이 있는 사람에게는 경사와 계단, 긴 거리가 부담이 될 수 있습니다. Arthritis UK는 평탄한 경로, 짧은 거리와 휴식 기회를 제안합니다. 출발할 때 돌아올 거리도 생각하고, 쉬어 갈 벤치가 있는 길을 고르면 계획을 조정하기 쉽습니다. 사진 속 인물을 골관절염 환자로 나타낸 것은 아닙니다.\n\n## 통증을 무조건 참으라는 뜻은 아닙니다\n\n운동을 시작할 때 불편이 있을 수 있지만, 새롭게 심해지는 통증이나 부기를 같은 현상으로 넘겨서는 안 됩니다. 걷는 중 절뚝거림이 늘거나 일상 활동이 어려워진다면 양을 줄이고 평가를 받으세요. 갑작스러운 심한 통증, 체중을 싣기 어려운 상태, 열과 함께 붉고 뜨겁게 붓는 관절은 신속한 진료가 필요합니다. 이 글은 통증 허용 점수나 개인별 운동량을 처방하지 않습니다.\n\n## 시간을 나누고 반응을 기록해보세요\n\n한 번에 긴 거리를 걷기 어렵다면 짧은 구간과 휴식을 조합할 수 있습니다. 걸은 시간, 경사, 걷는 중 불편과 이후 생활에서 느낀 변화를 적어 상담 자료로 활용하세요. 같은 걸음 수라도 환경과 개인의 상태에 따라 부담이 다릅니다.\n\n## 보조도구도 함께 검토할 수 있습니다\n\n보행이 불안하거나 통증 때문에 이동이 제한된다면 지팡이 등 보조도구가 필요한지 상담하세요. 신발과 도구는 몸에 맞게 선택하고 사용법을 배워야 합니다. 특정 깔창이나 바른 자세 걷기만으로 연골이 재생되거나 골관절염이 완치된다고 말할 수는 없습니다.\n\n## 오래 이어갈 수 있는 활동을 찾으세요\n\n걷기가 어렵다면 다른 활동을 포함한 계획을 고려할 수 있습니다. 무릎의 상태와 선호를 반영해 조정하는 것이 중요합니다. 오늘의 목표를 ‘남만큼 걷기’보다 ‘내 몸의 반응을 살피며 움직이기’로 정해보세요.\n\n### 참고 자료와 한계\n\n2026년 12월 7일 NHS와 Arthritis UK의 원자료를 확인했습니다. 이 글은 공공의료·전문단체의 일반 안내를 해설한 자료이며 새로운 임상시험이나 개인별 재활 처방이 아닙니다. 기존 지침을 최신 연구로 표시하지 않았습니다.\n\n[NHS · 골관절염 치료와 지원](https://www.nhs.uk/conditions/osteoarthritis/treatment/)\n\n[Arthritis UK · 관절염이 있을 때 걷기](https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/walking-with-arthritis/)\n\n사진: [Muhammed Hanefi / Pexels #35445595](https://www.pexels.com/photo/elderly-man-walking-in-peaceful-park-pathway-35445595/) · [Pexels License](https://www.pexels.com/license/). 공원 걷기 참고 사진으로, 특정 질환의 환자나 협회 교육 현장을 나타내지 않습니다.",
+    "category": "걷기 정보",
+    "author": "대한바른자세걷기협회",
+    "source_name": "NHS · Arthritis UK",
+    "source_url": "https://www.nhs.uk/conditions/osteoarthritis/treatment/",
+    "cover_id": "",
+    "cover_image": "/assets/images/knee-osteoarthritis-pexels-35445595.jpg",
+    "cover_alt": "벤치가 놓인 공원 보행로를 지팡이와 함께 걷는 남성의 뒷모습",
+    "cover_caption": "Muhammed Hanefi / Pexels #35445595 · Pexels License. 특정 질환의 환자 사진이나 협회 교육 현장이 아닙니다.",
+    "body_images": [],
+    "asset_ids": "[]",
+    "status": "published",
+    "published_at": "2026-12-07T09:00:00+09:00",
+    "updated_at": "2026-12-07T09:00:00+09:00"
   }
 ];
