@@ -1,4 +1,3 @@
-// Bundled association blog posts.
 export const bundledPosts = [
   {
     "id": "bundled-plantar-fasciitis-causes-treatment-exercise-guide",
@@ -745,5 +744,25 @@ export const bundledPosts = [
     "status": "published",
     "published_at": "2026-12-04T08:58:00+09:00",
     "updated_at": "2026-12-04T08:58:00+09:00"
+  },
+  {
+    "id": "bundled-walking-air-quality-planning",
+    "slug": "walking-air-quality-planning",
+    "title": "걷기 전 대기질 확인: 시간·장소·운동 강도를 함께 조절하세요",
+    "excerpt": "대한바른자세걷기협회가 에어코리아·AirNow·EPA 안내를 바탕으로 걷기 전 대기질 확인과 야외활동 계획 조정 방법을 설명합니다.",
+    "body": "걷기 운동을 계획할 때 거리와 속도뿐 아니라 공기 상태도 살펴보세요. 대한바른자세걷기협회는 바른 자세 걷기를 꾸준히 이어가기 위해, 대기질에 따라 시간·장소·운동 강도를 조정하는 방법을 안내합니다.\n\n## 맑아 보이는 하늘만으로 판단하지 마세요\n\n공기의 투명도나 냄새만으로 오염 수준을 알 수는 없습니다. 국내에서는 에어코리아의 지역별 대기정보와 예보·경보, 국민 행동요령을 함께 확인하세요. 출발 전 확인한 정보의 측정 시각과 지역도 살피는 것이 좋습니다.\n\n## 예보와 현재 정보는 역할이 다릅니다\n\n예보는 활동 계획을 세울 때, 현재 정보는 출발 시점의 상황을 확인할 때 도움이 됩니다. AirNow는 대기질이 하루 중에도 달라질 수 있다고 설명합니다. 미국 AQI와 국내 통합대기환경지수는 체계가 다르므로 숫자나 색상을 그대로 서로 바꾸어 적용하지 않습니다.\n\n## 공기가 나쁘면 걷기 계획을 바꿀 수 있습니다\n\nEPA는 대기오염 수준과 개인의 건강 상태, 활동 시간과 강도를 함께 고려하도록 안내합니다. 상황에 따라 시간을 줄이거나 강도를 낮추고, 공기가 더 나은 시간으로 미루는 선택을 할 수 있습니다. 목표 걸음 수를 채우기 위해 나쁜 공기 속에서 계속 걷는 것을 원칙으로 삼지는 마세요.\n\n## 길을 바꾸는 것도 한 방법입니다\n\n차량이 많은 도로 바로 옆을 피하고 다른 안전한 동선을 고려해보세요. 다만 공원이나 나무가 많은 장소라고 해서 대기질이 항상 좋다는 뜻은 아닙니다. 대표사진은 산책로의 참고 이미지이며 촬영 장소의 공기 상태를 보증하지 않습니다. 실내로 바꾸더라도 환기와 실내 오염원 등 환경을 함께 살펴야 합니다.\n\n## 몸의 신호와 기존 관리 계획을 우선하세요\n\n기침이나 숨참 등 불편이 생기면 활동을 줄이거나 중단하고 상태를 살피세요. 심장·호흡기 질환이 있다면 담당 의료진에게 안내받은 활동 계획을 따릅니다. 심한 호흡곤란이나 흉통이 나타나면 즉시 의료 도움을 받으세요. 증상만으로 대기오염 때문이라고 단정하지 않습니다.\n\n## 오늘의 걷기는 세 가지를 확인하고 출발하세요\n\n지역 대기정보의 시각, 바꿀 수 있는 걷기 시간과 장소, 몸의 상태를 차례로 확인해보세요. 이 순서는 공공기관 안내를 생활에 연결한 협회의 실천 제안입니다. 바른 자세 걷기는 특정 자세를 지키는 것에 더해, 안전하게 움직일 환경을 선택하는 일도 포함합니다.\n\n### 근거와 참고 자료\n\n이 글은 공공기관 안내를 바탕으로 한 생활 실천 해설이며 개인별 운동 처방이나 새로운 임상시험 보고가 아닙니다. 2026년 12월 6일 원자료를 확인했습니다. 아래 EPA 글은 2021년 자료로, 최신 연구 결과로 표현하지 않았습니다. 오늘 특정 지역의 대기질이 나쁘다고 판단한 글도 아닙니다.\n\n[에어코리아 · 지역 대기정보와 예보·경보](https://www.airkorea.or.kr/web/)\n\n[AirNow · 대기질 정보 활용](https://www.airnow.gov/aqi/aqi-basics/using-air-quality-index/)\n\n[EPA · 대기오염과 야외 운동, 2021](https://www.epa.gov/sciencematters/should-you-exercise-outside-air-pollution)\n\n### 사진 출처\n\n[Elizabeth Iris / Pexels #7635360](https://www.pexels.com/photo/photo-of-a-pathway-between-trees-7635360/) · [Pexels License](https://www.pexels.com/license/). 실제 산책로 참고 사진이며 협회 현장 사진이 아닙니다.",
+    "category": "걷기 정보",
+    "author": "대한바른자세걷기협회",
+    "source_name": "에어코리아 · AirNow · EPA",
+    "source_url": "https://www.airkorea.or.kr/web/",
+    "cover_id": "",
+    "cover_image": "/assets/images/walking-air-quality-pexels-7635360.jpg",
+    "cover_alt": "나무 사이로 길게 이어진 공원 산책로의 실제 사진",
+    "cover_caption": "사진: Elizabeth Iris / Pexels #7635360 · Pexels License. 산책로 참고 사진이며 해당 장소의 대기질을 보증하지 않습니다.",
+    "body_images": [],
+    "asset_ids": "[]",
+    "status": "published",
+    "published_at": "2026-12-06T09:00:00+09:00",
+    "updated_at": "2026-12-06T09:00:00+09:00"
   }
 ];
