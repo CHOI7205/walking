@@ -796,7 +796,7 @@ export const bundledPosts = [
     "source_name": "AHA · NHS · Cambridge University Hospitals",
     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/",
     "cover_id": "",
-    "cover_image": "/assets/images/standing-dizziness-pexels-17510842.jpg",
+    "cover_image": "/assets/images/standing-dizziness-pexels-17510842.jpg?v=20261208",
     "cover_alt": "나무 그늘과 산책길 옆에 놓인 팔걸이 있는 빈 공원 벤치",
     "cover_caption": "Atahan Demir / Pexels #17510842 · Pexels License. 실제 공원 참고 사진이며 협회 교육 현장이 아닙니다.",
     "body_images": [],
