@@ -1,3 +1,4 @@
+// Bundled published posts.
 export const bundledPosts = [
   {
     "id": "bundled-plantar-fasciitis-causes-treatment-exercise-guide",
@@ -904,5 +905,25 @@ export const bundledPosts = [
     "status": "published",
     "published_at": "2026-12-13T09:00:00+09:00",
     "updated_at": "2026-12-13T09:00:00+09:00"
+  },
+  {
+    "id": "bundled-high-blood-pressure-walking-habit",
+    "slug": "high-blood-pressure-walking-habit",
+    "title": "고혈압과 걷기: 꾸준한 활동을 혈압 관리에 더하는 방법",
+    "excerpt": "대한바른자세걷기협회가 AHA·CDC·WHO 자료를 바탕으로 고혈압이 있는 성인의 점진적인 걷기와 처방·혈압 확인을 함께 이어가는 방법을 정리합니다.",
+    "body": "## 혈압이 걱정될 때 걷기를 어떻게 시작할까요\n\n건강검진에서 혈압이 높다는 말을 들으면 당장 많이 걸어야 할지, 운동하면 더 오를까 쉬어야 할지 고민하게 됩니다. 혈압 관리는 한 번의 운동량으로 결정되지 않습니다. 평소 활동과 치료, 생활 습관을 함께 살피는 과정입니다. 오늘은 고혈압이 있는 성인이 걷기를 생활에 더할 때 생각할 점을 알아봅니다. 다른 사람의 속도나 거리를 그대로 따라가기보다 현재 건강 상태와 활동 경험부터 돌아보세요. 운동을 오래 쉬었거나 심혈관 질환이 있다면 시작할 활동과 주의점을 의료진에게 확인하는 편이 좋습니다. [AHA — Getting Active to Control High Blood Pressure](https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/getting-active-to-control-high-blood-pressure)\n\n## 빠른 기록보다 규칙적인 활동의 의미를 봅니다\n\n미국심장협회 AHA는 규칙적인 신체활동이 높은 혈압을 관리하는 데 도움이 될 수 있으며 빠르게 걷기 같은 중간 강도의 활동도 유익하다고 설명합니다. 미국 CDC도 꾸준한 신체활동을 혈압을 낮추는 데 도움이 되는 생활 습관으로 안내합니다. 이는 오늘 세게 걸으면 누구나 같은 폭으로 혈압이 떨어진다는 약속은 아닙니다. 걷는 속도를 무조건 높이거나 한 번에 많은 거리를 채울 필요도 없습니다. 자신의 생활에서 반복할 수 있는 시간을 찾고, 몸의 반응에 맞춰 조금씩 조정하는 데 초점을 맞춥니다. [AHA — Getting Active to Control High Blood Pressure](https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/getting-active-to-control-high-blood-pressure) · [CDC — Preventing High Blood Pressure](https://www.cdc.gov/high-blood-pressure/prevention/)\n\n## 처음에는 익숙한 길에서 서서히 늘립니다\n\nAHA는 최근 활동이 적었던 사람에게 천천히 시작하고 양과 강도를 점차 늘리도록 권합니다. 이를 일상에 적용한다면 돌아오기 쉬운 가까운 길에서 짧게 걸어보는 방법이 있습니다. 처음부터 언덕이나 긴 코스를 선택하기보다 현재 편안하게 움직일 수 있는 범위를 확인하는 것입니다. 하루 계획을 세울 때는 걸을 시간뿐 아니라 쉬어갈 곳과 돌아오는 길도 생각해보세요. 몸이 불편한 날에는 예정한 양을 줄이거나 쉬는 선택을 할 수 있습니다. 전날 못 걸었다고 다음 날 한꺼번에 보충하며 무리할 이유는 없습니다. [AHA — Getting Active to Control High Blood Pressure](https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/getting-active-to-control-high-blood-pressure)\n\n## 시작과 끝에는 속도를 부드럽게 바꿉니다\n\n걷기 시작부터 급하게 속도를 내기보다 느린 걸음으로 몸을 움직여보고, 끝날 때도 서서히 속도를 낮춥니다. AHA는 준비와 마무리 운동이 심장을 휴식과 활동 사이에서 점진적으로 전환하도록 돕는다고 설명합니다. 숨을 참으면서 힘을 주는 행동도 피하고 편안하게 호흡하세요. 동행이 있다면 서로의 속도를 확인하고, 뒤처진다는 이유로 무리하게 따라가지 않도록 합니다. 활동 중 가슴 통증이나 심한 호흡곤란 같은 증상이 생기면 즉시 멈추고 응급 도움을 받으세요. 불편을 참고 목표를 완수하는 것이 혈압 관리의 기준은 아닙니다. [AHA — Getting Active to Control High Blood Pressure](https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/getting-active-to-control-high-blood-pressure)\n\n## 걷기와 함께 처방·측정·생활 습관을 이어갑니다\n\n세계보건기구 WHO는 신체활동 등 생활 습관의 변화가 혈압 관리에 도움이 되지만 많은 사람에게 약물치료도 필요하다고 안내합니다. 걷기를 시작했다는 이유로 처방약을 임의로 줄이거나 끊지 마세요. 고혈압은 별다른 증상이 없을 수 있으므로 몸이 가볍게 느껴진다는 사실만으로 조절 상태를 판단하지도 않습니다. 혈압은 의료진에게 안내받은 방법으로 확인하고 진료 때 기록을 함께 살펴보세요. CDC가 권하는 충분한 수면과 스트레스 관리 등도 돌아봅니다. 운동 하나로 모든 관리 과제를 해결하려 하지 않는 것입니다. [WHO — Hypertension](https://www.who.int/news-room/fact-sheets/detail/hypertension) · [CDC — Preventing High Blood Pressure](https://www.cdc.gov/high-blood-pressure/prevention/)\n\n## 오늘은 이어갈 수 있는 걷기 한 번을 정합니다\n\n오늘 일정에서 익숙한 길을 편안하게 걸을 수 있는 때를 하나 골라보세요. 출발 전에는 몸 상태와 안전한 이동 환경을 살피고, 돌아온 뒤에는 얼마나 빨랐는지보다 활동 중 불편이 없었는지 돌아봅니다. 시간과 몸의 느낌을 간단히 적어두면 이후 활동을 조정하거나 상담할 때 도움이 될 수 있습니다. 아직 시작이 어렵다면 다음 진료에서 자신에게 맞는 걷기 계획을 질문할 내용을 적는 것도 한 걸음입니다. 목표는 하루 만에 혈압 수치를 바꾸는 일이 아니라 치료와 생활 관리 속에 지속 가능한 움직임을 더하는 것입니다.\n\n대표 사진: [Kaique Rocha / Pexels](https://www.pexels.com/photo/green-trees-growing-along-footpath-in-park-4773951/), [Pexels License](https://www.pexels.com/license/).",
+    "category": "걷기 정보",
+    "author": "대한바른자세걷기협회",
+    "source_name": "AHA · CDC · WHO",
+    "source_url": "https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/getting-active-to-control-high-blood-pressure",
+    "cover_id": "",
+    "cover_image": "/assets/images/high-blood-pressure-walking-habit.png",
+    "cover_alt": "나무 사이로 곡선 산책로가 이어지는 공원을 위에서 본 실제 사진",
+    "cover_caption": "산책로 참고 사진. Kaique Rocha / Pexels, Pexels License. 특정 장소의 운동 효과나 혈압 개선을 입증하는 사진이 아닙니다.",
+    "body_images": [],
+    "asset_ids": "[]",
+    "status": "published",
+    "published_at": "2026-12-14T00:04:07.528Z",
+    "updated_at": "2026-12-14T00:04:07.528Z"
   }
 ];

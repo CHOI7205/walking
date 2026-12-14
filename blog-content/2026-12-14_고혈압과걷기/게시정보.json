@@ -1,0 +1,31 @@
+{
+  "title": "고혈압과 걷기: 꾸준한 활동을 혈압 관리에 더하는 방법",
+  "slug": "high-blood-pressure-walking-habit",
+  "date": "2026-12-14",
+  "category": "걷기 정보",
+  "summary": "대한바른자세걷기협회가 AHA·CDC·WHO 자료를 바탕으로 고혈압이 있는 성인의 점진적인 걷기와 처방·혈압 확인을 함께 이어가는 방법을 정리합니다.",
+  "paragraph_count": 6,
+  "character_count_including_spaces": 1872,
+  "publication_status": "검토 완료·공개 준비",
+  "cover_file": "대표이미지.png",
+  "image_alt": "나무 사이로 곡선 산책로가 이어지는 공원을 위에서 본 실제 사진",
+  "image_caption": "산책로 참고 사진. Kaique Rocha / Pexels, Pexels License. 특정 장소의 운동 효과나 혈압 개선을 입증하는 사진이 아닙니다.",
+  "image_credit": {
+    "creator": "Kaique Rocha",
+    "page": "https://www.pexels.com/photo/green-trees-growing-along-footpath-in-park-4773951/",
+    "original_url": "https://images.pexels.com/photos/4773951/pexels-photo-4773951.jpeg",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "edit": "원본 비율 유지한1600px 제공본, JPEG→PNG 형식변환만. AI생성/내용편집 없음.",
+    "checked_on": "2026-12-14"
+  },
+  "sources": [
+    "https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/getting-active-to-control-high-blood-pressure",
+    "https://www.cdc.gov/high-blood-pressure/prevention/",
+    "https://www.who.int/news-room/fact-sheets/detail/hypertension"
+  ],
+  "research_agents": [
+    "dec14_bp_sources"
+  ],
+  "checked_at": "2026-12-14"
+}
