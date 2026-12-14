@@ -6,7 +6,7 @@
   "summary": "대한바른자세걷기협회가 AHA·CDC·WHO 자료를 바탕으로 고혈압이 있는 성인의 점진적인 걷기와 처방·혈압 확인을 함께 이어가는 방법을 정리합니다.",
   "paragraph_count": 6,
   "character_count_including_spaces": 1872,
-  "publication_status": "검토 완료·공개 준비",
+  "publication_status": "홈페이지 공개 완료",
   "cover_file": "대표이미지.png",
   "image_alt": "나무 사이로 곡선 산책로가 이어지는 공원을 위에서 본 실제 사진",
   "image_caption": "산책로 참고 사진. Kaique Rocha / Pexels, Pexels License. 특정 장소의 운동 효과나 혈압 개선을 입증하는 사진이 아닙니다.",
@@ -27,5 +27,10 @@
   "research_agents": [
     "dec14_bp_sources"
   ],
-  "checked_at": "2026-12-14"
+  "checked_at": "2026-12-14",
+  "public_url": "https://bareunwalking.org/press/high-blood-pressure-walking-habit/",
+  "deployment_commit": "5e4c03d",
+  "published_at": "2026-12-14T00:04:07.528Z",
+  "verified_at": "2026-12-14T00:06:15.366Z",
+  "verification": "Cloudflare Pages success; 공개 목록·상세·대표이미지·출처·사이트맵·RSS 확인"
 }
