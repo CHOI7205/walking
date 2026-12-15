@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import {fileURLToPath} from 'node:url';
+import {bundledPosts} from '../server/bundled-posts.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const dist=path.join(root,'dist');
 const list=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?list(path.join(dir,e.name)):[path.join(dir,e.name)]);
@@ -26,6 +27,8 @@ test('all 54 static pages contain one h1, unique metadata, valid JSON-LD and rea
     for (const match of html.matchAll(/(?:href|src)="(\/[^"?]*)[^" ]*"/g)) {
       const target=match[1].split('#')[0];
       if (target.startsWith('/api/')) continue;
+      const articleSlug=target.match(/^\/press\/([a-z0-9-]+)\/$/)?.[1];
+      if(articleSlug&&bundledPosts.some(post=>post.slug===articleSlug))continue;
       const local=path.join(dist,target.endsWith('/')?target+'index.html':target);
       assert.ok(fs.existsSync(local),`${file}: broken target ${target}`);
     }

@@ -8,7 +8,7 @@ import { renderReviews } from './reviews.mjs';
 import { renderLiquaCare } from './liqua-care.mjs';
 import { brandedTitle, relatedEducation, seoUpdated } from '../server/seo.mjs';
 import { pressPromotionVideo } from '../server/render-press.mjs';
-import { renderSchoolNotice } from './school-notice.mjs';
+import { renderSchoolNotice, renderSchoolBanner } from './school-notice.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const config = JSON.parse(await fs.readFile(path.join(root, 'site.config.json'), 'utf8'));
@@ -74,6 +74,7 @@ async function writePage({route,title,description,body,schema=[],crumbs=[],noind
   await fs.mkdir(path.dirname(filename),{recursive:true});
   const finalHtml=html.replace('</head>', '<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/assets/pwa/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><script src="/assets/pwa/install.js" defer></script></head>').replace('<link rel="stylesheet" href="/assets/styles.css">','<link rel="stylesheet" href="/assets/styles.css"><link rel="stylesheet" href="/assets/cms.css">').replace('</main>',()=>`${['/','/news/'].includes(route)?'<!--LATEST_PRESS-->':''}</main>`);
   let pageHtml=finalHtml;
+  if(route==='/')pageHtml=pageHtml.replace('<main id="main">',()=>'<main id="main">'+renderSchoolBanner());
   if(route==='/programs/school/')pageHtml=pageHtml.replace('<h2>교육은 어떻게 구성하나요?</h2>',()=>renderSchoolNotice(origin)+'<h2>교육은 어떻게 구성하나요?</h2>');
   if(route==='/news/')pageHtml=pageHtml.replace('<p class="callout">아래 항목은 활동 기록과 상시 안내입니다. 현재 모집 중인 교육 공고를 뜻하지 않습니다.</p>',()=>renderSchoolNotice(origin)+'<p class="source-note">아래는 이전 활동 기록과 상시 안내입니다.</p>');
   await fs.writeFile(filename,pageHtml.replaceAll('/assets/app.js',heroAssets['app.js']).replaceAll('/assets/styles.css',heroAssets['styles.css']));
