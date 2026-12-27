@@ -1176,7 +1176,7 @@ export const bundledPosts = [
     "source_name": "부산시 · Visit Busan",
     "source_url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000201001001000&uc_seq=284",
     "cover_id": "",
-    "cover_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Dongbaekseom_island,_Busan.jpg/960px-Dongbaekseom_island,_Busan.jpg",
+    "cover_image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Dongbaekseom_island,_Busan.jpg/960px-Dongbaekseom_island,_Busan.jpg",
     "cover_alt": "부산 동백섬 해안의 바다 풍경을 담은 실제 사진",
     "cover_caption": "Brit in Seoul / Wikimedia Commons · CC BY-SA 4.0 · 2024년 5월 사진. 겨울 현재 현장 사진이 아닙니다.",
     "body_images": [],
