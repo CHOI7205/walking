@@ -64,9 +64,10 @@ test('RSS includes full public article bodies and absolute image URLs as escaped
   assert.equal(response.status,200);
   const xml=await response.text();
   const {posts}=await listPublished(null,{limit:30});
-  const post=posts.find(p=>p.body_images?.length);
-  assert.ok(post,'feed contains a photographed activity article');
-  assert.ok(xml.includes('src=&quot;'+config.origin+post.body_images[0]+'&quot;'));
+  const post=posts.find(p=>p.cover_image?.startsWith('/'));
+  assert.ok(post,'feed contains an article cover');
+  assert.ok(xml.includes('src=&quot;'+new URL(post.cover_image,config.origin).href+'&quot;'));
+  for(const item of posts)for(const image of item.body_images||[])assert.ok(xml.includes('src=&quot;'+new URL(image,config.origin).href+'&quot;'));
   assert.ok(!xml.includes('src=&quot;/'));
   assert.ok(xml.includes('&lt;h2&gt;'));
   assert.ok(xml.includes('&lt;a href=&quot;'+config.origin+'/press/'+post.slug+'/&quot;'));

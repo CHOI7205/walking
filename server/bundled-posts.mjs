@@ -1,3 +1,4 @@
+// Bundled published posts.
 export const bundledPosts = [
   {
     "id": "bundled-dongjak-stress-foot-pressure",
@@ -1264,5 +1265,25 @@ export const bundledPosts = [
     "status": "published",
     "published_at": "2026-12-30T09:00:00+09:00",
     "updated_at": "2026-12-30T09:00:00+09:00"
+  },
+  {
+    "id": "bundled-new-year-sunrise-winter-hiking-footwear-safety",
+    "slug": "new-year-sunrise-winter-hiking-footwear-safety",
+    "title": "새해 해돋이 산행, 빙판길 등산화·아이젠과 발목·무릎 보호법",
+    "excerpt": "대한바른자세걷기협회가 새해 해돋이 산행을 위한 겨울 등산화 선택, 뒤꿈치 고정 끈 조절, 아이젠 호환성과 발목·무릎 보호 원칙을 공공·의료·등산단체 자료로 정리합니다.",
+    "body": "## 해 뜨기 전 산길은 장비보다 이동 계획부터\n\n1월 1일 해돋이를 보려고 어두운 산길을 오를 때는 평소 익숙한 코스도 다르게 느껴집니다. 새벽 추위와 결빙, 혼잡한 탐방로에서는 서두르는 발걸음이 위험해질 수 있습니다. 국립공원공단은 겨울 산행에 아이젠과 등산 스틱을 준비하고 정규 탐방로를 이용하도록 안내합니다. 출발 전 해당 공원의 입산 시간·통제와 기상 정보를 다시 확인하세요. 과거 해맞이 행사의 개방 시간이 올해도 같다고 생각해서는 안 됩니다. 헤드랜턴과 여분 전원, 방한 장갑·옷을 챙기고, 정상에 서는 일보다 내려올 여유를 남기는 계획을 세웁니다. [국립공원공단 — 새해맞이 산행 안전수칙(KDI 재게시)](https://eiec.kdi.re.kr/policy/materialView.do?num=262078&pg=&pp=20&topic=O)\n\n## 등산화는 보온·방수와 발에 맞는지를 함께 봅니다\n\n밑창이 닳은 운동화나 평평한 일상화 대신 겨울 지형에 맞는 접지력과 보온·방수 성능을 갖춘 등산화를 고릅니다. 실제 사용할 양말을 신고 발가락이 눌리지 않는지, 뒤꿈치가 크게 들리지 않는지 걸어 확인하세요. 두꺼운 양말을 여러 겹 넣어 신발이 꽉 끼면 적합한 착용이라고 보기 어렵습니다. 목이 높은 등산화도 발목 염좌를 반드시 막아주지는 않습니다. Mountaineering Scotland는 지형과 눈·얼음 상태에 따라 신발을 달리 선택하고 아이젠과의 호환성을 확인하도록 안내합니다. 새 신발은 산행 당일 처음 신지 말고 미리 착용감을 확인합니다. [Mountaineering Scotland — Winter boots](https://www.mountaineering.scot/activities/mountaineering/winter-mountaineering/getting-started/boots) · [NPS — Winter Hiking Tips](https://home.nps.gov/articles/000/winterhikingtips.htm)\n\n## 끈은 뒤꿈치를 잡되 발등을 압박하지 않게\n\n발을 신발 뒤쪽에 안정적으로 자리 잡게 한 뒤 발가락 쪽부터 끈의 여유를 고르게 조절합니다. 하산할 때 발이 앞으로 밀리면 발가락이 앞코에 닿을 수 있습니다. 상단에 추가 구멍이 있는 신발은 같은 쪽 구멍으로 끈을 올려 양쪽에 작은 고리를 만들고, 각 끈을 반대쪽 고리에 통과시켜 뒤꿈치를 고정한 뒤 묶는 힐록 방식을 고려할 수 있습니다. 고리형 구멍이 없는 후크 부츠에 억지로 적용하지 말고 제품 안내를 따르세요. 저림이나 발등 통증이 생기면 안전한 곳에서 다시 조절합니다. 끈 조절은 맞지 않는 사이즈나 빙판 접지력을 해결하지 못합니다. [Foot and Ankle Center of Lake City — Heel lock](https://www.bergdpm.com/video/how-to-create-a-heel-lock-for-a-hiking-shoe.cfm) · [REI — Lacing hiking boots](https://www.rei.com/learn/expert-advice/lacing-hiking-boots.html)\n\n## 아이젠은 미끄러진 뒤가 아니라 결빙 전에\n\n신발만으로 얼음 위 안전을 보장할 수 없으므로 코스에 맞는 미끄럼 방지 장비를 준비합니다. 집에서 등산화에 장착해 크기와 고정 상태를 확인하고, 얼음 구간에 들어서기 전 평탄하고 안전한 곳에서 착용하세요. 걷는 중에도 벗겨짐이나 풀린 부분이 없는지 살핍니다. 체인형 미끄럼 방지 장비와 전문 산악용 크램폰은 용도와 필요한 기술이 다릅니다. 가파른 단단한 얼음 사면은 간편 장비만 믿고 들어갈 곳이 아닙니다. 장비의 사용 범위를 넘거나 다룰 자신이 없으면 코스를 바꾸거나 돌아서세요. [Mountaineering Scotland — Winter boots](https://www.mountaineering.scot/activities/mountaineering/winter-mountaineering/getting-started/boots)\n\n## 발목·무릎은 짧은 걸음과 여유 있는 하산으로\n\n눈·얼음 위에서는 보폭을 줄여 천천히 이동하고 뛰어 내려오거나 갑자기 방향을 틀지 않습니다. 스틱은 발 디딤을 돕도록 사용하되 체중을 전부 맡기지 말고, 사용할 수 있는 난간도 활용하세요. 정상에서 오래 추위에 떨다 급히 내려오기보다 보온과 휴식을 챙깁니다. 발목을 자주 접질리거나 관절 통증이 있다면 사전에 활동 범위와 필요한 보조기를 의료진과 상의하세요. 산행 중 통증·부기나 불안정감이 생기면 무리해서 진행하지 않습니다. 다친 뒤 발을 딛기 어렵다면 도움을 요청하고 응급 상황에는 119에 연락하세요. [국립공원공단 — 새해맞이 산행 안전수칙(KDI 재게시)](https://eiec.kdi.re.kr/policy/materialView.do?num=262078&pg=&pp=20&topic=O) · [Schwameder 외 — Knee joint forces during downhill walking with hiking poles, 1999](https://pubmed.ncbi.nlm.nih.gov/10622357/)\n\n## 오늘 밤에는 신발과 장비를 함께 점검하세요\n\n오늘은 양말을 신은 채 등산화를 묶고 아이젠을 장착해보며 준비를 마무리하세요. 끈 끝과 장비 고정끈이 걸리적거리지 않는지 확인하고 랜턴 작동도 점검합니다. 동행자와 코스·출발 및 하산 계획을 공유하고, 결빙이나 강풍이 심하면 낮은 전망 장소나 다음 기회로 바꾸기로 약속해두세요. 사진 속 전문 장비를 그대로 사는 것보다 내 신발·코스·경험에 맞는 준비가 중요합니다. 새해 첫걸음의 목표는 정상 도착 기록보다 무사히 돌아와 다음 산책까지 이어가는 것입니다. [국립공원공단 — 새해맞이 산행 안전수칙(KDI 재게시)](https://eiec.kdi.re.kr/policy/materialView.do?num=262078&pg=&pp=20&topic=O)\n\n사진: [Maël BALLAND / Pexels](https://www.pexels.com/photo/a-person-wearing-yellow-and-black-hiking-shoes-on-top-of-a-mountain-18331821/), [Pexels License](https://www.pexels.com/license/).",
+    "category": "걷기 정보",
+    "author": "대한바른자세걷기협회",
+    "source_name": "국립공원공단 · Mountaineering Scotland · 족부 의료기관 · REI · NPS",
+    "source_url": "https://eiec.kdi.re.kr/policy/materialView.do?num=262078&pg=&pp=20&topic=O",
+    "cover_id": "",
+    "cover_image": "/assets/images/new-year-sunrise-winter-hiking-footwear-safety.png",
+    "cover_alt": "노란 겨울 등산화에 전문 산악용 크램폰을 장착한 실제 장비 참고 사진",
+    "cover_caption": "장비 참고 사진: Maël BALLAND / Pexels, Pexels License. 전문 산악용 크램폰 예시로, 모든 해돋이 코스에 필요한 제품이나 착용법을 뜻하지 않습니다. 국내 산행 현장 사진이 아닙니다.",
+    "body_images": [],
+    "asset_ids": "[]",
+    "status": "published",
+    "published_at": "2026-12-30T22:57:44.951Z",
+    "updated_at": "2026-12-30T22:57:44.951Z"
   }
 ];
