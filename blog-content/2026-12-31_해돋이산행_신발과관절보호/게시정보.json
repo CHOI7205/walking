@@ -6,7 +6,7 @@
   "summary": "대한바른자세걷기협회가 새해 해돋이 산행을 위한 겨울 등산화 선택, 뒤꿈치 고정 끈 조절, 아이젠 호환성과 발목·무릎 보호 원칙을 공공·의료·등산단체 자료로 정리합니다.",
   "paragraph_count": 6,
   "character_count_including_spaces": 1898,
-  "publication_status": "사용자 요청 즉시 공개 준비",
+  "publication_status": "홈페이지 공개 완료",
   "cover_file": "대표이미지.png",
   "image_alt": "노란 겨울 등산화에 전문 산악용 크램폰을 장착한 실제 장비 참고 사진",
   "image_caption": "장비 참고 사진: Maël BALLAND / Pexels, Pexels License. 전문 산악용 크램폰 예시로, 모든 해돋이 코스에 필요한 제품이나 착용법을 뜻하지 않습니다. 국내 산행 현장 사진이 아닙니다.",
@@ -30,5 +30,10 @@
   "research_agents": [
     "sunrise_ice_evidence"
   ],
-  "checked_at": "2026-12-31"
+  "checked_at": "2026-12-31",
+  "public_url": "https://bareunwalking.org/press/new-year-sunrise-winter-hiking-footwear-safety/",
+  "deployment_commit": "9223f71",
+  "published_at": "2026-12-30T22:57:44.951Z",
+  "verified_at": "2026-12-30T23:00:14.706Z",
+  "verification": "Cloudflare Pages success; 두 공개도메인 본문·사진200,목록·출처·사이트맵·RSS확인"
 }
