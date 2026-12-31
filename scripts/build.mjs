@@ -82,7 +82,7 @@ async function writePage({route,title,description,body,schema=[],crumbs=[],noind
 <div aria-hidden="true" class="ny27-year">2027</div>
 <h2 id="ny27-title"><span class="ny27-sr">2027년 </span>새해 복 많이 받으세요</h2>
 <p class="ny27-walk">새해에도 바른 자세로<br>우리 함께 힘차게 걸어요!</p>
-<img src="/assets/images/ny27-stroll.webp" alt="">
+<img src="/assets/images/ny27-mist.webp" alt="안개 낀 산책길에서 나란히 풍경을 바라보는 두 사람">
 </div>
 <div class="ny27-actions"><button type="button" id="ny27-hide">오늘 하루 보지 않기</button><button type="button">닫기</button></div>
 </dialog>`);
