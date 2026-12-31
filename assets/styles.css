@@ -86,3 +86,21 @@ html:has(.class-notice[open]){overflow:hidden}
 .review-story{margin-bottom:48px;border-top:4px solid var(--teal)}.review-story h2{margin:12px 0 16px;line-height:1.45;word-break:keep-all;overflow-wrap:anywhere}.review-story .prose{margin-top:24px}.review-story .source-note{line-height:1.8}
 @media(max-width:1100px){.school-banner-link{grid-template-columns:minmax(0,1fr) 185px;gap:22px}.school-banner-copy h2{font-size:25px}.school-banner-poster{display:none}.school-banner-action{padding-left:22px}.school-banner-info{font-size:13px}}
 @media(max-width:600px){.school-banner-link{grid-template-columns:1fr;gap:16px;padding-top:21px;padding-bottom:22px}.school-banner-copy h2{font-size:25px;line-height:1.4}.school-banner-copy h2>span{font-size:19px}.school-banner-info{font-size:13px;margin-top:11px}.school-banner-method{font-size:12px}.school-banner-label{font-size:12px;gap:9px}.school-banner-action{border-left:0;border-top:1px solid #aad1df;padding:13px 0 0;display:grid;grid-template-columns:1fr auto;gap:0 15px;align-items:center}.school-banner-deadline-label{grid-column:1;font-size:11px}.school-banner-action strong{grid-column:1;font-size:24px}.school-banner-action strong span{font-size:20px}.school-banner-year{grid-column:1}.school-banner-button{grid-column:2;grid-row:1/4;margin-top:0;gap:15px;padding:11px 14px;font-size:12px}}
+
+
+#ny27{width:min(420px,92vw);max-width:none;max-height:92dvh;padding:0;margin:auto;border:none;border-radius:22px;background:#fff8e9;color:#123f40;text-align:center;box-shadow:0 20px 80px #001c2344;overscroll-behavior:contain}
+#ny27:not([open]){display:none}
+#ny27::backdrop{background:rgba(7,28,34,.65)}
+html:has(#ny27[open]){overflow:hidden}
+#ny27 .ny27-card{position:relative;padding-top:26px}
+#ny27 b{font-size:14px;letter-spacing:.04em}
+#ny27 p{margin:13px 0 0;font-size:clamp(13px,3.8vw,16px);color:#435653;line-height:1.6;letter-spacing:-.035em}
+#ny27 .ny27-year{font:bold clamp(64px,19vw,88px)/1 Georgia,serif;color:#bf4927;letter-spacing:-.045em;margin:12px 0 2px}
+#ny27 h2{font:bold clamp(22px,6.6vw,30px)/1.4 "Noto Serif CJK KR",serif;letter-spacing:-.06em;color:#153f3c;margin:0}
+#ny27 .ny27-sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#ny27 .ny27-walk{font-size:clamp(16px,4.6vw,20px);line-height:1.45;color:#125351;font-weight:700;margin:14px 0 0;position:relative;z-index:1}
+#ny27 img{width:100%;height:auto;display:block;mask-image:linear-gradient(transparent,#000 21%)}
+#ny27 button{font:inherit;font-size:14px;color:inherit;border:0;background:transparent;cursor:pointer;min-height:44px;padding:0 16px}
+#ny27 button:focus-visible{outline:2px solid currentColor;outline-offset:-5px}
+#ny27 .ny27-x{position:absolute;right:4px;top:4px;font-size:26px;width:44px;padding:0}
+#ny27 .ny27-actions{display:flex;justify-content:space-between;background:#103f40;color:white;padding:3px 6px;position:sticky;bottom:0;z-index:2}

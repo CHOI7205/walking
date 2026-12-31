@@ -104,3 +104,23 @@ applicationForm?.addEventListener('submit', async event => {
     delete applicationForm.dataset.submitting;
   }
 });
+
+
+(() => {
+  const popup = document.getElementById('ny27');
+  if (!popup || !popup.showModal) return;
+  const today = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10);
+  if (today < '2026-12-31' || today > '2027-01-07') return;
+  const key = 'walking-ny27-hidden';
+  try { if (localStorage.getItem(key) === today) return; } catch {}
+  if (today >= '2027-01-01') {
+    popup.querySelector('#ny27-thanks').textContent = '2026년 한 해, 함께 걸어주셔서 감사합니다.';
+  }
+  popup.addEventListener('click', event => {
+    if (event.target.id === 'ny27-hide') {
+      try { localStorage.setItem(key, today); } catch {}
+    }
+    if (event.target.closest('button')) popup.close();
+  });
+  popup.showModal();
+})();
